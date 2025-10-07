@@ -1,0 +1,76 @@
+body{
+  background-image: url(https://images5.alphacoders.com/967/967270.png);
+  /* background-image: url(hhttps://wallpapers.com/images/featured/immagini-di-yu-gi-oh-ua91qgg5kka3dy07.jpg); */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  /* height: 100vh; */
+  margin: 0;
+}
+
+.container{
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.card{
+  border: 1px solid rgb(219, 219, 219);
+  background-color: rgba(255, 255, 255, 0.456);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.36);
+  padding: 20px;
+  margin: 20px;
+  text-align: center;
+  max-width: 250px;
+  display: inline-block;
+  height: 430px; /*altezza dela card piu alta, cosi tutti alti uguali*/
+  vertical-align: top;
+  min-width: 270px;
+}
+
+ul{
+  list-style-type: none;
+  padding-left: 0; /*eliminare spazio vuoto dei punti*/
+  margin-left: 0;
+}
+
+.card-img{
+  /* max-width: 80%;
+  height: auto; */
+  margin-bottom: 10px;
+}
+
+
+@font-face {
+  font-family: "yugiohList";
+  src: url("fonts/.yugiohList.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Squearel";
+  src: url("fonts/Squearel.otf") format("truetype");
+}
+
+.list-group {
+  font-family: "yugiohList";
+  color: rgb(53, 53, 53);
+}
+
+.card-title {
+  font-family: "Squearel";
+  margin: 0;
+}
+
+
+.titolo{
+  width: 600px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+h1{
+  color: white;
+  font-size: 2.7em;
+  text-align: center;
+  font-family: Squearel;
+}
