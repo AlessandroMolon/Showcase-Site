@@ -1,12 +1,29 @@
-# React + Vite
+# 🐉 Collezione di Draghi Yu-Gi-Oh! - React Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Un piccolo progetto React che mostra una **collezione di draghi Yu-Gi-Oh!** tramite componenti personalizzati.  
+Ogni drago è rappresentato con la propria immagine, nome e caratteristiche (tipo, attributo, livello e statistiche ATK/DEF).  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Funzionalità
 
-## Expanding the ESLint configuration
+- ✅ Visualizzazione di **carte drago** con informazioni dettagliate  
+- 🖼️ Ogni carta mostra immagine, titolo e dettagli in elenco  
+- ⚙️ Struttura **modulare** con componenti React (`Card`)  
+- 💡 Pronto per aggiungere un **menu interattivo** che permetta di:
+  - Scegliere il tipo di drago (es. Luce, Fuoco, Vento, ecc.)
+  - Aggiungere draghi ai **preferiti**  
+  - Filtrare e gestire la collezione
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧩 Struttura del progetto
+```
+📂 src
+┣ 📂 components
+┃ ┗ 📜 Card.jsx # Componente che mostra la singola carta
+┣ 📜 App.jsx # File principale con la collezione
+┣ 📜 main.jsx # Entry point di React
+📂 public
+┗ 🖼️ yughiohTitle.png # Logo del progetto
+```
