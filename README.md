@@ -5,19 +5,19 @@ Ogni drago è rappresentato con la propria immagine, nome e caratteristiche (tip
 
 ---
 
-## 🚀 Funzionalità
+## Funzionalità
 
-- ✅ Visualizzazione di **carte drago** con informazioni dettagliate  
-- 🖼️ Ogni carta mostra immagine, titolo e dettagli in elenco  
-- ⚙️ Struttura **modulare** con componenti React (`Card`)  
-- 💡 Pronto per aggiungere un **menu interattivo** che permetta di:
+- Visualizzazione di **carte drago** con informazioni dettagliate  
+- Ogni carta mostra immagine, titolo e dettagli in elenco  
+- Struttura **modulare** con componenti React (`Card`)  
+- Pronto per aggiungere un **menu interattivo** che permetta di:
   - Scegliere il tipo di drago (es. Luce, Fuoco, Vento, ecc.)
   - Aggiungere draghi ai **preferiti**  
   - Filtrare e gestire la collezione
 
 ---
 
-## 🧩 Struttura del progetto
+## Struttura del progetto
 ```
 📂 src
 ┣ 📂 components
